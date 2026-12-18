@@ -1,0 +1,131 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://gamecheat.dev/schemas/telemetry.schema.json",
+  "title": "Telemetry",
+  "description": "Bundle of raw evidence samples for one player session, consumed by the game-cheating-exploit-detection engine.",
+  "type": "object",
+  "required": ["player_id", "game_id", "session_start_ms"],
+  "additionalProperties": false,
+  "properties": {
+    "player_id": { "type": "string", "minLength": 1 },
+    "game_id": { "type": "string", "minLength": 1 },
+    "session_start_ms": { "type": "integer", "minimum": 0 },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["timestamp_ms", "hit", "headshot", "target_distance_m", "aim_angle_before_deg", "aim_angle_after_deg", "reaction_time_ms"],
+        "additionalProperties": false,
+        "properties": {
+          "timestamp_ms": { "type": "integer", "minimum": 0 },
+          "hit": { "type": "boolean" },
+          "headshot": { "type": "boolean" },
+          "target_distance_m": { "type": "number", "minimum": 0 },
+          "aim_angle_before_deg": { "type": "number" },
+          "aim_angle_after_deg": { "type": "number" },
+          "reaction_time_ms": { "type": "number", "minimum": 0 }
+        }
+      }
+    },
+    "aim_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["timestamp_ms", "target_entity_id", "line_of_sight", "aim_angle_to_target_deg", "duration_ms"],
+        "additionalProperties": false,
+        "properties": {
+          "timestamp_ms": { "type": "integer", "minimum": 0 },
+          "target_entity_id": { "type": "string" },
+          "line_of_sight": { "type": "boolean" },
+          "aim_angle_to_target_deg": { "type": "number" },
+          "duration_ms": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["timestamp_ms", "action"],
+        "additionalProperties": false,
+        "properties": {
+          "timestamp_ms": { "type": "integer", "minimum": 0 },
+          "action": { "type": "string" }
+        }
+      }
+    },
+    "memory_snapshots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["checkpoint", "expected_hash", "actual_hash", "timestamp_ms"],
+        "additionalProperties": false,
+        "properties": {
+          "checkpoint": { "type": "string" },
+          "expected_hash": { "type": "string" },
+          "actual_hash": { "type": "string" },
+          "timestamp_ms": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "inventory_snapshots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["timestamp_ms", "items"],
+        "additionalProperties": false,
+        "properties": {
+          "timestamp_ms": { "type": "integer", "minimum": 0 },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["uid", "item_id", "quantity"],
+              "additionalProperties": false,
+              "properties": {
+                "uid": { "type": "string" },
+                "item_id": { "type": "string" },
+                "quantity": { "type": "integer", "minimum": 0 }
+              }
+            }
+          }
+        }
+      }
+    },
+    "positions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["timestamp_ms", "x", "y", "z"],
+        "additionalProperties": false,
+        "properties": {
+          "timestamp_ms": { "type": "integer", "minimum": 0 },
+          "x": { "type": "number" },
+          "y": { "type": "number" },
+          "z": { "type": "number" }
+        }
+      }
+    },
+    "economy_events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["timestamp_ms", "delta", "source"],
+        "additionalProperties": false,
+        "properties": {
+          "timestamp_ms": { "type": "integer", "minimum": 0 },
+          "delta": { "type": "integer" },
+          "source": { "type": "string" }
+        }
+      }
+    },
+    "level_bounds": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": { "type": "number" },
+      "description": "[x0, y0, z0, x1, y1, z1]"
+    },
+    "economy_earn_cap_per_min": { "type": "integer", "minimum": 0 }
+  }
+}

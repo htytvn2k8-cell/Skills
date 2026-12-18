@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-cheating-exploit-detection"
+version = "1.1.0"
+description = "Production-grade game anti-cheat & exploit detection harness (Claude Code skill + executable engine)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "game-cheating-exploit-detection contributors" }]
+keywords = ["anti-cheat", "game", "exploit-detection", "anomaly-detection", "claude-skill"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment",
+    "Topic :: Security",
+]
+dependencies = [
+    "requests>=2.31.0",
+    "feedparser>=6.0.10",
+    "python-dateutil>=2.8.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov>=4.0"]
+crawl = []  # network crawl deps already covered by core deps
+
+[project.scripts]
+gamecheat = "gamecheat.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src", "."]
+include = ["gamecheat*", "config*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"

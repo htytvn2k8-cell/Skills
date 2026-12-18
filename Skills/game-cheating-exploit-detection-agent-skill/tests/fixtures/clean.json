@@ -1,0 +1,547 @@
+{
+  "player_id": "P_CLEAN",
+  "game_id": "FPS-001",
+  "session_start_ms": 0,
+  "shots": [
+    {
+      "timestamp_ms": 1000,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 0,
+      "aim_angle_after_deg": 4,
+      "reaction_time_ms": 266.7
+    },
+    {
+      "timestamp_ms": 1100,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 7,
+      "aim_angle_after_deg": 11,
+      "reaction_time_ms": 193.0
+    },
+    {
+      "timestamp_ms": 1200,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 14,
+      "aim_angle_after_deg": 18,
+      "reaction_time_ms": 223.0
+    },
+    {
+      "timestamp_ms": 1300,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 21,
+      "aim_angle_after_deg": 25,
+      "reaction_time_ms": 216.8
+    },
+    {
+      "timestamp_ms": 1400,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 28,
+      "aim_angle_after_deg": 32,
+      "reaction_time_ms": 278.4
+    },
+    {
+      "timestamp_ms": 1500,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 35,
+      "aim_angle_after_deg": 39,
+      "reaction_time_ms": 271.2
+    },
+    {
+      "timestamp_ms": 1600,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 42,
+      "aim_angle_after_deg": 46,
+      "reaction_time_ms": 297.1
+    },
+    {
+      "timestamp_ms": 1700,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 49,
+      "aim_angle_after_deg": 53,
+      "reaction_time_ms": 200.4
+    },
+    {
+      "timestamp_ms": 1800,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 56,
+      "aim_angle_after_deg": 60,
+      "reaction_time_ms": 240.6
+    },
+    {
+      "timestamp_ms": 1900,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 63,
+      "aim_angle_after_deg": 67,
+      "reaction_time_ms": 193.6
+    },
+    {
+      "timestamp_ms": 2000,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 70,
+      "aim_angle_after_deg": 74,
+      "reaction_time_ms": 216.2
+    },
+    {
+      "timestamp_ms": 2100,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 77,
+      "aim_angle_after_deg": 81,
+      "reaction_time_ms": 250.6
+    },
+    {
+      "timestamp_ms": 2200,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 84,
+      "aim_angle_after_deg": 88,
+      "reaction_time_ms": 193.2
+    },
+    {
+      "timestamp_ms": 2300,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 91,
+      "aim_angle_after_deg": 95,
+      "reaction_time_ms": 213.9
+    },
+    {
+      "timestamp_ms": 2400,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 98,
+      "aim_angle_after_deg": 102,
+      "reaction_time_ms": 268.0
+    },
+    {
+      "timestamp_ms": 2500,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 105,
+      "aim_angle_after_deg": 109,
+      "reaction_time_ms": 255.4
+    },
+    {
+      "timestamp_ms": 2600,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 112,
+      "aim_angle_after_deg": 116,
+      "reaction_time_ms": 216.5
+    },
+    {
+      "timestamp_ms": 2700,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 119,
+      "aim_angle_after_deg": 123,
+      "reaction_time_ms": 260.7
+    },
+    {
+      "timestamp_ms": 2800,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 126,
+      "aim_angle_after_deg": 130,
+      "reaction_time_ms": 287.1
+    },
+    {
+      "timestamp_ms": 2900,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 133,
+      "aim_angle_after_deg": 137,
+      "reaction_time_ms": 190.8
+    },
+    {
+      "timestamp_ms": 3000,
+      "hit": true,
+      "headshot": true,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 140,
+      "aim_angle_after_deg": 144,
+      "reaction_time_ms": 286.7
+    },
+    {
+      "timestamp_ms": 3100,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 147,
+      "aim_angle_after_deg": 151,
+      "reaction_time_ms": 273.8
+    },
+    {
+      "timestamp_ms": 3200,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 154,
+      "aim_angle_after_deg": 158,
+      "reaction_time_ms": 230.8
+    },
+    {
+      "timestamp_ms": 3300,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 161,
+      "aim_angle_after_deg": 165,
+      "reaction_time_ms": 208.7
+    },
+    {
+      "timestamp_ms": 3400,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 168,
+      "aim_angle_after_deg": 172,
+      "reaction_time_ms": 304.9
+    },
+    {
+      "timestamp_ms": 3500,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 175,
+      "aim_angle_after_deg": 179,
+      "reaction_time_ms": 230.4
+    },
+    {
+      "timestamp_ms": 3600,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 182,
+      "aim_angle_after_deg": 186,
+      "reaction_time_ms": 201.1
+    },
+    {
+      "timestamp_ms": 3700,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 189,
+      "aim_angle_after_deg": 193,
+      "reaction_time_ms": 201.6
+    },
+    {
+      "timestamp_ms": 3800,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 196,
+      "aim_angle_after_deg": 200,
+      "reaction_time_ms": 291.7
+    },
+    {
+      "timestamp_ms": 3900,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 203,
+      "aim_angle_after_deg": 207,
+      "reaction_time_ms": 262.4
+    },
+    {
+      "timestamp_ms": 4000,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 210,
+      "aim_angle_after_deg": 214,
+      "reaction_time_ms": 286.9
+    },
+    {
+      "timestamp_ms": 4100,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 217,
+      "aim_angle_after_deg": 221,
+      "reaction_time_ms": 277.6
+    },
+    {
+      "timestamp_ms": 4200,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 224,
+      "aim_angle_after_deg": 228,
+      "reaction_time_ms": 254.3
+    },
+    {
+      "timestamp_ms": 4300,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 231,
+      "aim_angle_after_deg": 235,
+      "reaction_time_ms": 306.8
+    },
+    {
+      "timestamp_ms": 4400,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 238,
+      "aim_angle_after_deg": 242,
+      "reaction_time_ms": 235.4
+    },
+    {
+      "timestamp_ms": 4500,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 245,
+      "aim_angle_after_deg": 249,
+      "reaction_time_ms": 256.2
+    },
+    {
+      "timestamp_ms": 4600,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 252,
+      "aim_angle_after_deg": 256,
+      "reaction_time_ms": 289.5
+    },
+    {
+      "timestamp_ms": 4700,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 259,
+      "aim_angle_after_deg": 263,
+      "reaction_time_ms": 264.2
+    },
+    {
+      "timestamp_ms": 4800,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 266,
+      "aim_angle_after_deg": 270,
+      "reaction_time_ms": 293.4
+    },
+    {
+      "timestamp_ms": 4900,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 273,
+      "aim_angle_after_deg": 277,
+      "reaction_time_ms": 259.3
+    },
+    {
+      "timestamp_ms": 5000,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 280,
+      "aim_angle_after_deg": 284,
+      "reaction_time_ms": 274.5
+    },
+    {
+      "timestamp_ms": 5100,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 287,
+      "aim_angle_after_deg": 291,
+      "reaction_time_ms": 195.5
+    },
+    {
+      "timestamp_ms": 5200,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 294,
+      "aim_angle_after_deg": 298,
+      "reaction_time_ms": 217.3
+    },
+    {
+      "timestamp_ms": 5300,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 301,
+      "aim_angle_after_deg": 305,
+      "reaction_time_ms": 224.7
+    },
+    {
+      "timestamp_ms": 5400,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 308,
+      "aim_angle_after_deg": 312,
+      "reaction_time_ms": 199.6
+    },
+    {
+      "timestamp_ms": 5500,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 315,
+      "aim_angle_after_deg": 319,
+      "reaction_time_ms": 217.9
+    },
+    {
+      "timestamp_ms": 5600,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 322,
+      "aim_angle_after_deg": 326,
+      "reaction_time_ms": 202.1
+    },
+    {
+      "timestamp_ms": 5700,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 329,
+      "aim_angle_after_deg": 333,
+      "reaction_time_ms": 223.4
+    },
+    {
+      "timestamp_ms": 5800,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 336,
+      "aim_angle_after_deg": 340,
+      "reaction_time_ms": 266.3
+    },
+    {
+      "timestamp_ms": 5900,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 343,
+      "aim_angle_after_deg": 347,
+      "reaction_time_ms": 233.8
+    },
+    {
+      "timestamp_ms": 6000,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 350,
+      "aim_angle_after_deg": 354,
+      "reaction_time_ms": 234.4
+    },
+    {
+      "timestamp_ms": 6100,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 357,
+      "aim_angle_after_deg": 1,
+      "reaction_time_ms": 215.1
+    },
+    {
+      "timestamp_ms": 6200,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 4,
+      "aim_angle_after_deg": 8,
+      "reaction_time_ms": 222.0
+    },
+    {
+      "timestamp_ms": 6300,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 11,
+      "aim_angle_after_deg": 15,
+      "reaction_time_ms": 302.4
+    },
+    {
+      "timestamp_ms": 6400,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 18,
+      "aim_angle_after_deg": 22,
+      "reaction_time_ms": 267.8
+    },
+    {
+      "timestamp_ms": 6500,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 25,
+      "aim_angle_after_deg": 29,
+      "reaction_time_ms": 263.1
+    },
+    {
+      "timestamp_ms": 6600,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 32,
+      "aim_angle_after_deg": 36,
+      "reaction_time_ms": 210.5
+    },
+    {
+      "timestamp_ms": 6700,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 39,
+      "aim_angle_after_deg": 43,
+      "reaction_time_ms": 277.5
+    },
+    {
+      "timestamp_ms": 6800,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 46,
+      "aim_angle_after_deg": 50,
+      "reaction_time_ms": 209.6
+    },
+    {
+      "timestamp_ms": 6900,
+      "hit": true,
+      "headshot": false,
+      "target_distance_m": 25,
+      "aim_angle_before_deg": 53,
+      "aim_angle_after_deg": 57,
+      "reaction_time_ms": 235.5
+    }
+  ]
+}

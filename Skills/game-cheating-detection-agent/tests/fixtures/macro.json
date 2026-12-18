@@ -1,0 +1,247 @@
+{
+  "player_id": "P_MACRO",
+  "game_id": "RHYTHM-001",
+  "session_start_ms": 0,
+  "inputs": [
+    {
+      "timestamp_ms": 49,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 97,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 148,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 196,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 246,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 296,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 344,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 394,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 442,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 492,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 540,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 589,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 638,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 690,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 738,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 787,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 838,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 889,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 940,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 989,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1041,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1089,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1141,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1190,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1239,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1287,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1336,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1388,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1436,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1487,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1537,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1587,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1637,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1685,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1733,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1782,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1833,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1883,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1932,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 1982,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2032,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2081,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2132,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2183,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2232,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2282,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2332,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2384,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2435,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2484,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2536,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2584,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2634,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2685,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2734,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2784,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2832,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2883,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2934,
+      "action": "fire"
+    },
+    {
+      "timestamp_ms": 2984,
+      "action": "fire"
+    }
+  ]
+}

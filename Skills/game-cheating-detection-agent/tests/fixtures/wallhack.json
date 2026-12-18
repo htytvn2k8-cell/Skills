@@ -1,0 +1,287 @@
+{
+  "player_id": "P_WALL",
+  "game_id": "FPS-001",
+  "session_start_ms": 0,
+  "aim_events": [
+    {
+      "timestamp_ms": 1000,
+      "target_entity_id": "E0",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 0,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 1200,
+      "target_entity_id": "E1",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 11,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 1400,
+      "target_entity_id": "E2",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 22,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 1600,
+      "target_entity_id": "E3",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 33,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 1800,
+      "target_entity_id": "E4",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 44,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 2000,
+      "target_entity_id": "E5",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 55,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 2200,
+      "target_entity_id": "E6",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 66,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 2400,
+      "target_entity_id": "E7",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 77,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 2600,
+      "target_entity_id": "E8",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 88,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 2800,
+      "target_entity_id": "E9",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 99,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 3000,
+      "target_entity_id": "E10",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 110,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 3200,
+      "target_entity_id": "E11",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 121,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 3400,
+      "target_entity_id": "E12",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 132,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 3600,
+      "target_entity_id": "E13",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 143,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 3800,
+      "target_entity_id": "E14",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 154,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 4000,
+      "target_entity_id": "E15",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 165,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 4200,
+      "target_entity_id": "E16",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 176,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 4400,
+      "target_entity_id": "E17",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 187,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 4600,
+      "target_entity_id": "E18",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 198,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 4800,
+      "target_entity_id": "E19",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 209,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 5000,
+      "target_entity_id": "E20",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 220,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 5200,
+      "target_entity_id": "E21",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 231,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 5400,
+      "target_entity_id": "E22",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 242,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 5600,
+      "target_entity_id": "E23",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 253,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 5800,
+      "target_entity_id": "E24",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 264,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 6000,
+      "target_entity_id": "E25",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 275,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 6200,
+      "target_entity_id": "E26",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 286,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 6400,
+      "target_entity_id": "E27",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 297,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 6600,
+      "target_entity_id": "E28",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 308,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 6800,
+      "target_entity_id": "E29",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 319,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 7000,
+      "target_entity_id": "E30",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 330,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 7200,
+      "target_entity_id": "E31",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 341,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 7400,
+      "target_entity_id": "E32",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 352,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 7600,
+      "target_entity_id": "E33",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 3,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 7800,
+      "target_entity_id": "E34",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 14,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 8000,
+      "target_entity_id": "E35",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 25,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 8200,
+      "target_entity_id": "E36",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 36,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 8400,
+      "target_entity_id": "E37",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 47,
+      "duration_ms": 200
+    },
+    {
+      "timestamp_ms": 8600,
+      "target_entity_id": "E38",
+      "line_of_sight": false,
+      "aim_angle_to_target_deg": 58,
+      "duration_ms": 1500
+    },
+    {
+      "timestamp_ms": 8800,
+      "target_entity_id": "E39",
+      "line_of_sight": true,
+      "aim_angle_to_target_deg": 69,
+      "duration_ms": 200
+    }
+  ]
+}

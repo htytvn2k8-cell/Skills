@@ -1,0 +1,152 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://gamecheat.dev/schemas/report.schema.json",
+  "title": "HarnessReport",
+  "description": "Full end-to-end report emitted by gamecheat.harness.Harness.",
+  "type": "object",
+  "required": ["requirements", "evidence", "detection", "knowledge", "verdict", "gates", "degradation_level", "language", "version", "generated_at"],
+  "additionalProperties": false,
+  "properties": {
+    "requirements": { "$ref": "#/definitions/Requirements" },
+    "evidence": { "$ref": "#/definitions/EvidenceBundle" },
+    "detection": { "$ref": "#/definitions/DetectionResult" },
+    "knowledge": { "$ref": "#/definitions/KnowledgeResult" },
+    "verdict": { "$ref": "#/definitions/Verdict" },
+    "gates": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/GateResult" }
+    },
+    "degradation_level": { "type": "integer", "minimum": 0, "maximum": 4 },
+    "language": { "type": "string", "enum": ["en", "vi"] },
+    "version": { "type": "string" },
+    "generated_at": { "type": "string" }
+  },
+  "definitions": {
+    "Requirements": {
+      "type": "object",
+      "required": ["object_of_analysis", "language"],
+      "properties": {
+        "object_of_analysis": { "type": "string" },
+        "scope": { "type": "string" },
+        "timeframe": { "type": "string" },
+        "available_inputs": { "type": "array", "items": { "type": "string" } },
+        "target_audience": { "type": "string" },
+        "language": { "type": "string", "enum": ["en", "vi"] },
+        "analysis_type": { "type": "string" },
+        "notes": { "type": "string" }
+      }
+    },
+    "EvidenceItem": {
+      "type": "object",
+      "required": ["label", "value", "source", "date", "tier"],
+      "properties": {
+        "label": { "type": "string" },
+        "value": { "type": "string" },
+        "source": { "type": "string" },
+        "date": { "type": "string" },
+        "tier": { "type": "string", "enum": ["Tier 1", "Tier 2", "Tier 3", "Tier 4"] },
+        "access_url": { "type": "string" }
+      }
+    },
+    "EvidenceBundle": {
+      "type": "object",
+      "required": ["current_data", "authoritative_docs", "limitation_flag", "degradation_level"],
+      "properties": {
+        "current_data": { "type": "array", "items": { "$ref": "#/definitions/EvidenceItem" } },
+        "authoritative_docs": { "type": "array", "items": { "$ref": "#/definitions/EvidenceItem" } },
+        "recent_news": { "type": "array", "items": { "$ref": "#/definitions/EvidenceItem" } },
+        "reference_benchmarks": { "type": "array", "items": { "$ref": "#/definitions/EvidenceItem" } },
+        "limitation_flag": { "type": "boolean" },
+        "degradation_level": { "type": "integer", "minimum": 0, "maximum": 4 }
+      }
+    },
+    "Finding": {
+      "type": "object",
+      "required": ["detector", "category", "signal", "metric", "value", "threshold", "confidence"],
+      "properties": {
+        "detector": { "type": "string" },
+        "category": { "type": "string" },
+        "signal": { "type": "string" },
+        "metric": { "type": "string" },
+        "value": { "type": "number" },
+        "threshold": { "type": "number" },
+        "confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "evidence": { "type": "array", "items": { "type": "string" } },
+        "samples_used": { "type": "integer", "minimum": 0 },
+        "false_positive_risk": { "type": "string", "enum": ["low", "medium", "high"] }
+      }
+    },
+    "DetectionResult": {
+      "type": "object",
+      "required": ["player_id", "findings", "categories_detected", "overall_confidence"],
+      "properties": {
+        "player_id": { "type": "string" },
+        "findings": { "type": "array", "items": { "$ref": "#/definitions/Finding" } },
+        "categories_detected": { "type": "array", "items": { "type": "string" } },
+        "evaluated_categories": { "type": "array", "items": { "type": "string" } },
+        "overall_confidence": { "type": "number", "minimum": 0, "maximum": 1 },
+        "evidence_chain": { "type": "array", "items": { "type": "string" } },
+        "false_positive_review": { "type": "string" },
+        "scenarios": { "type": "object" },
+        "data_gaps": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "KnowledgeCitation": {
+      "type": "object",
+      "required": ["authors", "year", "title", "venue", "doi_or_url", "tier", "relevance"],
+      "properties": {
+        "authors": { "type": "string" },
+        "year": { "type": "integer", "minimum": 1900 },
+        "title": { "type": "string" },
+        "venue": { "type": "string" },
+        "doi_or_url": { "type": "string" },
+        "tier": { "type": "string", "enum": ["Tier 1", "Tier 2", "Tier 3", "Tier 4"] },
+        "relevance": { "type": "string", "enum": ["H", "M", "L"] },
+        "key_finding": { "type": "string" }
+      }
+    },
+    "KnowledgeResult": {
+      "type": "object",
+      "required": ["citations", "gaps", "coverage"],
+      "properties": {
+        "citations": { "type": "array", "items": { "$ref": "#/definitions/KnowledgeCitation" } },
+        "gaps": { "type": "array", "items": { "type": "string" } },
+        "coverage": { "type": "string", "enum": ["Strong", "Moderate", "Weak"] }
+      }
+    },
+    "KeyRisk": {
+      "type": "object",
+      "required": ["description", "probability", "impact"],
+      "properties": {
+        "description": { "type": "string" },
+        "probability": { "type": "string", "enum": ["low", "medium", "high"] },
+        "impact": { "type": "string", "enum": ["low", "medium", "high"] }
+      }
+    },
+    "Verdict": {
+      "type": "object",
+      "required": ["conclusion", "disclosure"],
+      "properties": {
+        "conclusion": { "type": "string", "enum": ["Confirmed Cheat/Exploit", "Suspicious (needs review)", "No Evidence", "Inconclusive"] },
+        "scenarios": { "type": "object" },
+        "key_risks": { "type": "array", "items": { "$ref": "#/definitions/KeyRisk" } },
+        "evidence_chain": { "type": "array", "items": { "type": "string" } },
+        "remediation": { "type": "array", "items": { "type": "string" } },
+        "disclosure": { "type": "string" },
+        "limitations": { "type": "array", "items": { "type": "string" } },
+        "generated_at": { "type": "string" }
+      }
+    },
+    "GateResult": {
+      "type": "object",
+      "required": ["gate_id", "passed", "message"],
+      "properties": {
+        "gate_id": { "type": "string" },
+        "passed": { "type": "boolean" },
+        "message": { "type": "string" },
+        "auto_fix_applied": { "type": "boolean" },
+        "retries": { "type": "integer", "minimum": 0 }
+      }
+    }
+  }
+}

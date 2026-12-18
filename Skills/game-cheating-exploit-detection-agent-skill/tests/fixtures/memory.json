@@ -1,0 +1,19 @@
+{
+  "player_id": "P_MEM",
+  "game_id": "FPS-001",
+  "session_start_ms": 0,
+  "memory_snapshots": [
+    {
+      "checkpoint": "region_a",
+      "expected_hash": "a1b2c3",
+      "actual_hash": "a1b2c3",
+      "timestamp_ms": 1000
+    },
+    {
+      "checkpoint": "region_b",
+      "expected_hash": "deadbeef",
+      "actual_hash": "cafebabe",
+      "timestamp_ms": 2000
+    }
+  ]
+}

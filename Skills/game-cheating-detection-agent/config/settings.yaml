@@ -1,0 +1,39 @@
+# game-cheating-exploit-detection runtime settings
+# Safe, production-grade defaults. Override at deploy time via environment
+# variables (see config/settings.py for the full env-var map) or by editing this
+# file. Domain detection thresholds are NOT here; they live in
+# src/gamecheat/config.py (calibration constants).
+
+app_name: game-cheating-exploit-detection
+version: "1.2.0"
+env: production
+data_dir: data
+logs_dir: logs
+brain_path: SECOND-KNOWLEDGE-BRAIN.md
+fixtures_dir: tests/fixtures
+
+logging:
+  level: INFO
+  json: true
+  run_id_env: GAMECHEAT_RUN_ID
+
+llm:
+  provider: local           # local | openai | anthropic | http
+  model: ""
+  api_key_env: GAMECHEAT_LLM_API_KEY
+  base_url_env: GAMECHEAT_LLM_BASE_URL
+  temperature: 0.2
+  max_tokens: 1024
+  timeout_seconds: 30.0
+  max_retries: 2
+  base_retry_delay_seconds: 0.5
+
+feature_flags:
+  enable_router: true
+  enable_hooks: true
+  enable_tools: true
+  enable_llm: false          # off by default: engine is deterministic & CI-safe
+  enable_context_budget: true
+  enable_knowledge_crawl: true
+  enable_structured_logging: true
+  enable_agent_team: true

@@ -1,0 +1,28 @@
+%% game-cheating-exploit-detection - harness execution flow
+sequenceDiagram
+  participant U as User
+  participant H as Harness/Router
+  participant R as RequirementsGatherer
+  participant E as EvidenceCollector
+  participant C as CoreAnalysis
+  participant K as KnowledgeUpdater
+  participant A as Advisor
+  participant Q as QualityGates
+
+  U->>H: /game-cheating-exploit-detection [query]
+  H->>H: Pre-flight language detection
+  H->>R: Step 1 gather requirements
+  R-->>H: Requirements{object, scope, lang}
+  H->>E: Step 2 collect evidence
+  E-->>H: EvidenceBundle{tiered}
+  H->>C: Step 3 core analysis
+  C->>C: run detectors
+  C-->>H: DetectionResult{findings, conf, FP}
+  H->>K: Step 4 query knowledge brain
+  K-->>H: KnowledgeResult{citations, gaps}
+  H->>A: Step 5 synthesise verdict
+  A-->>H: Verdict{one of 4, disclosure}
+  H->>Q: Step 6 run gates U1-U6 G1-G4 ADV
+  Q-->>H: GateResults{passed/failed}
+  H-->>U: Report (JSON / markdown)
+  Note over Q: On gate fail: auto-fix, retry max 2,<br/>then emit explicit LIMITATION banner

@@ -1,0 +1,70 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://gamecheat.dev/schemas/tools.schema.json",
+  "title": "ToolRegistry Schemas",
+  "description": "Parameter + result JSON schemas for the built-in tools registered in gamecheat.tools.",
+  "type": "object",
+  "definitions": {
+    "TelemetryLoaderInput": {
+      "type": "object",
+      "required": ["path"],
+      "properties": { "path": { "type": "string" } }
+    },
+    "TelemetryLoaderResult": {
+      "type": "object",
+      "required": ["player_id"],
+      "properties": {
+        "player_id": { "type": "string" },
+        "game_id": { "type": "string" },
+        "session_start_ms": { "type": "integer" }
+      }
+    },
+    "KnowledgeBrainReaderInput": {
+      "type": "object",
+      "properties": {
+        "keywords": { "type": "array", "items": { "type": "string" } },
+        "path": { "type": "string" }
+      }
+    },
+    "KnowledgeBrainReaderResult": {
+      "type": "object",
+      "required": ["coverage"],
+      "properties": {
+        "citations": { "type": "array" },
+        "gaps": { "type": "array", "items": { "type": "string" } },
+        "coverage": { "type": "string", "enum": ["Strong", "Moderate", "Weak"] }
+      }
+    },
+    "GateRunnerInput": {
+      "type": "object",
+      "required": ["report"],
+      "properties": { "report": { "type": "object" } }
+    },
+    "GateRunnerResult": {
+      "type": "object",
+      "required": ["all_passed", "failed"],
+      "properties": {
+        "all_passed": { "type": "boolean" },
+        "gates": { "type": "array" },
+        "failed": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "ReportWriterInput": {
+      "type": "object",
+      "required": ["payload", "path"],
+      "properties": {
+        "payload": { "type": "object" },
+        "path": { "type": "string" }
+      }
+    },
+    "ReportWriterResult": {
+      "type": "object",
+      "required": ["written", "path"],
+      "properties": {
+        "written": { "type": "boolean" },
+        "path": { "type": "string" },
+        "bytes": { "type": "integer" }
+      }
+    }
+  }
+}

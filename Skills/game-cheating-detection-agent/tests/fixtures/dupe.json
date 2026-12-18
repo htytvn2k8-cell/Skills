@@ -1,0 +1,32 @@
+{
+  "player_id": "P_DUPE",
+  "game_id": "MMO-001",
+  "session_start_ms": 0,
+  "inventory_snapshots": [
+    {
+      "timestamp_ms": 1000,
+      "items": [
+        {
+          "uid": "u1",
+          "item_id": "sword",
+          "quantity": 1
+        },
+        {
+          "uid": "u1",
+          "item_id": "sword",
+          "quantity": 1
+        }
+      ]
+    },
+    {
+      "timestamp_ms": 2000,
+      "items": [
+        {
+          "uid": "u2",
+          "item_id": "shield",
+          "quantity": 1
+        }
+      ]
+    }
+  ]
+}

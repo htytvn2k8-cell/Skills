@@ -1,0 +1,14 @@
+include README.md
+include LICENSE
+include CLAUDE.md
+include SKILL.md
+include PROJECT-detail.md
+include PROJECT-DEVELOPMENT-PHASE-TRACKING.md
+include SECOND-KNOWLEDGE-BRAIN.md
+recursive-include skills *.md
+recursive-include tests *.md *.json
+recursive-include tools *.py
+recursive-include scripts *.py
+recursive-include references *.md
+recursive-include assets *.json *.mmd
+recursive-include config *.yaml *.py

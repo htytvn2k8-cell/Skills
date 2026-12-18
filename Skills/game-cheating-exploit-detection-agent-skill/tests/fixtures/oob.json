@@ -1,0 +1,27 @@
+{
+  "player_id": "P_OOB",
+  "game_id": "PLATFORM-001",
+  "session_start_ms": 0,
+  "level_bounds": [
+    0,
+    0,
+    0,
+    100,
+    100,
+    100
+  ],
+  "positions": [
+    {
+      "timestamp_ms": 1000,
+      "x": 50,
+      "y": 50,
+      "z": 50
+    },
+    {
+      "timestamp_ms": 1100,
+      "x": 150,
+      "y": 50,
+      "z": 50
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+%% game-cheating-exploit-detection - system architecture
+%% Render with any Mermaid renderer (GitHub, mermaid.live, mermaid-cli).
+flowchart TB
+  subgraph Inputs["Inputs"]
+    U[User query]
+    T[Telemetry JSON]
+    KB["SECOND-KNOWLEDGE-BRAIN.md"]
+  end
+
+  subgraph AgentLayer["Flexible Agent Layer"]
+    RTR["Router (chain-of-thought)"]
+    REG[("SkillRegistry")]
+    TREG[("ToolRegistry")]
+    HOOK[HookManager]
+    A1["RequirementsGathererAgent"]
+    A2["EvidenceCollectorAgent"]
+    A3["CoreAnalysisAgent"]
+    A4["KnowledgeUpdaterAgent"]
+    A5["AdvisorAgent"]
+  end
+
+  subgraph Engine["Deterministic Engine (src/gamecheat)"]
+    HAR["Harness"]
+    ANA["CoreAnalysis"]
+    DET["Detectors\naimbot|wallhack|macro|memory|exploit"]
+    ADV["Advisor"]
+    GATES["QualityGates U1-U6 G1-G4 ADV"]
+    KNOW["KnowledgeBrain reader"]
+  end
+
+  subgraph Out["Outputs"]
+    RPT["HarnessReport JSON"]
+    CLI["CLI / Skills"]
+    LOG["Structured logs"]
+  end
+
+  U --> RTR
+  T --> A2
+  KB --> A4
+  RTR --> REG
+  RTR --> TREG
+  RTR --> HOOK
+  REG --> A1 & A2 & A3 & A4 & A5
+  HOOK -. emits .-> LOG
+  A1 --> A2 --> A3 --> A4 --> A5
+  A3 --> ANA --> DET
+  A4 --> KNOW
+  A5 --> ADV
+  HAR --> ANA
+  HAR --> ADV
+  HAR --> GATES
+  GATES --> RPT
+  A5 --> RPT
+  RPT --> CLI
