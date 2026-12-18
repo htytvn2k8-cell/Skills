@@ -1,0 +1,43 @@
+name: Import original skills archive
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download and verify original archive
+        run: |
+          curl --fail --location --retry 3 'https://github.com/htytvn2k8-cell/Skills/releases/download/archive-v1/Skills.zip' -o /tmp/Skills.zip
+          echo 'dfd9aae197f76abfcb1ea75b1a0c833c85b99f3b9e43facb5725b1098583dd49  /tmp/Skills.zip' | sha256sum -c -
+      - name: Extract skill files without running them
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path, PurePosixPath
+          import zipfile, stat
+          skip = {'.git', '.venv', '__pycache__', '.pytest_cache', '.mypy_cache', 'node_modules'}
+          files = 0
+          with zipfile.ZipFile('/tmp/Skills.zip') as z:
+              for item in z.infolist():
+                  p = PurePosixPath(item.filename)
+                  if item.is_dir() or p.is_absolute() or '..' in p.parts or p.parts[0] != 'Skills':
+                      continue
+                  if skip.intersection(p.parts) or p.suffix in ('.pyc', '.pyo') or stat.S_ISLNK(item.external_attr >> 16):
+                      continue
+                  dest = Path(*p.parts)
+                  dest.parent.mkdir(parents=True, exist_ok=True)
+                  dest.write_bytes(z.read(item))
+                  if (item.external_attr >> 16) & 0o111:
+                      dest.chmod(0o755)
+                  files += 1
+          print(f'Imported {files} files, including {len(list(Path("Skills").rglob("SKILL.md")))} SKILL.md files.')
+          PY
+          git add -f -- Skills
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Import Skills archive for OpenCode discovery'
+            git push origin HEAD:main
+          fi
